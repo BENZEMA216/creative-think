@@ -1,0 +1,7 @@
+{
+  "name": "creative-think",
+  "version": "1.0.0",
+  "description": "创意思考推理链 - 从创意 brief 到结构化设计 prompt 的完整思维流程",
+  "author": "local",
+  "skills": [".claude/skills/creative-think"]
+}
